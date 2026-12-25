@@ -8,7 +8,15 @@
   <a href="https://github.com/atillaby/awoscan-docs">Documentation</a> ·
   <a href="https://awoscan.com/en/integrations/kling-ai">Integrations</a> ·
   <a href="mailto:hello@awoscan.com">Contact</a>
+</p><p align="center">
+  <a href="https://www.linkedin.com/company/awoscan">LinkedIn</a> ·
+  <a href="https://x.com/awoscan">X</a> ·
+  <a href="https://awoscan.substack.com">Substack</a> ·
+  <a href="https://www.reddit.com/r/GEO_TR/">GEO Türkiye</a> ·
+  <a href="https://www.instagram.com/awoscan">Instagram</a>
 </p>
+
+
 
 ## Our focus
 
