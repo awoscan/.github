@@ -13,7 +13,8 @@
   <a href="https://x.com/awoscan">X</a> ·
   <a href="https://awoscan.substack.com">Substack</a> ·
   <a href="https://www.reddit.com/r/GEO_TR/">GEO Türkiye</a> ·
-  <a href="https://www.instagram.com/awoscan">Instagram</a>
+  <a href="https://www.instagram.com/awoscan">Instagram</a> ·
+  <a href="https://www.youtube.com/@awoscan">YouTube</a>
 </p>
 
 
