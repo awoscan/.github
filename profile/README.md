@@ -2,13 +2,16 @@
   <a href="https://awoscan.com"><img src="https://awoscan.com/brand/awoscan-icon-512.png" width="128" alt="AwoScan logo"></a>
 </p>
 <h1 align="center">AwoScan</h1>
-<p align="center"><strong>Digital intelligence for continuous growth.</strong></p>
+<p align="center"><strong>Continuous Digital Improvement &amp; Competitive Intelligence Platform.</strong></p>
 <p align="center">
   <a href="https://awoscan.com">Official website</a> ·
+  <a href="https://awoscan.com/en/methodology">Methodology</a> ·
+  <a href="https://awoscan.com/en/transparency">Public Self-Audit</a> ·
   <a href="https://github.com/atillaby/awoscan-docs">Documentation</a> ·
-  <a href="https://awoscan.com/en/integrations/kling-ai">Integrations</a> ·
+  <a href="https://awoscan.com/en/integrations/kling-ai">Kling AI MCP</a> ·
   <a href="mailto:hello@awoscan.com">Contact</a>
-</p><p align="center">
+</p>
+<p align="center">
   <a href="https://www.linkedin.com/company/awoscan">LinkedIn</a> ·
   <a href="https://x.com/awoscan">X</a> ·
   <a href="https://awoscan.substack.com">Substack</a> ·
@@ -17,38 +20,38 @@
   <a href="https://www.youtube.com/@awoscan">YouTube</a>
 </p>
 
+## What AwoScan Measures
 
+AwoScan audits public websites with deterministic, evidence-backed rules — separating **Technical GEO Readiness** from **Live AI Model Visibility** (unmeasured channels are explicitly marked `Not measured` rather than estimated):
 
-## Our focus
-
-AwoScan is an AWO Technologies product for continuous digital improvement and competitive intelligence. We focus on helping organizations understand their visibility across search engines and AI-powered discovery, identify improvement opportunities, and track progress over time.
-
-| Digital intelligence | Purpose |
+| Scope | Verified Current Definition |
 | --- | --- |
-| Technical SEO | Understand technical website health and search discoverability |
-| GEO & AI visibility | Understand visibility in generative AI-powered discovery |
-| Competitive intelligence | Understand digital positioning in a sector |
-| Continuous improvement | Identify actionable priorities and evaluate progress |
+| Audit Engine | 367 runtime technical rules + 113 dedicated AI/GEO rules (**480 distinct rules**) across 11 layers |
+| Sector Leaderboards | **178 active sector pages** (173 assignable canonical sectors + 5 umbrella category hubs) |
+| Regulatory Pre-Assessment | **175 matrix rows** mapped to **162 unique canonical target sectors** (technical signals, not certification) |
+| AI Engine Coverage | Up to 12 AI engines documented transparently; plan quotas (e.g., Pro 5 LLM) denote tier limits, not platform total |
 
-## Public resources
+## Public Discovery & Verification Resources
 
 | Resource | Link |
 | --- | --- |
-| Product and current availability | [awoscan.com](https://awoscan.com) |
-| Public documentation and getting started | [awoscan-docs](https://github.com/atillaby/awoscan-docs) |
-| Integration resources | [Integration index](https://github.com/atillaby/awoscan-docs/blob/main/docs/integrations.md) |
-| Feedback and suggestions | [Public feedback forms](https://github.com/atillaby/awoscan-docs/issues/new/choose) |
-| Security and privacy | [Responsible reporting guidance](https://github.com/atillaby/awoscan-docs/blob/main/SECURITY.md) |
+| Public Self-Audit & Transparency (EN / TR) | [awoscan.com/en/transparency](https://awoscan.com/en/transparency) · [awoscan.com/tr/transparency](https://awoscan.com/tr/transparency) |
+| Audit Methodology | [awoscan.com/en/methodology](https://awoscan.com/en/methodology) |
+| Machine-Readable AI Manifests | [llms.txt](https://awoscan.com/llms.txt) · [llms-full.txt](https://awoscan.com/llms-full.txt) · [openapi.json](https://awoscan.com/openapi.json) |
+| Reproducible Sample Scorecard | [awoscan.com/en/company/awoscan.com](https://awoscan.com/en/company/awoscan.com) |
+| Kling AI Remote MCP Integration Guide | [awoscan.com/en/integrations/kling-ai](https://awoscan.com/en/integrations/kling-ai) |
+| Public Docs & Feedback | [atillaby/awoscan-docs](https://github.com/atillaby/awoscan-docs) · [SECURITY.md](https://github.com/atillaby/awoscan-docs/blob/main/SECURITY.md) |
+| Third-Party Listings | [SourceForge](https://sourceforge.net/software/product/AwoScan/) · [Capterra](https://www.capterra.com/p/10035327/AwoScan/) · [Trustpilot](https://www.trustpilot.com/review/awoscan.com) |
 
-Our public documentation is separate from proprietary product code, internal systems, and customer information. Product availability should be confirmed on the official website.
+*Entity disambiguation: AwoScan (`https://awoscan.com`) is an independent B2B SaaS platform for Technical SEO, AI Visibility (GEO), and competitive intelligence. It has no affiliation with `Awox`, `autoscan.app`, or automotive OBD hardware scanners.*
 
 ## Türkçe
 
-**Sürekli dijital gelişim ve rekabet istihbaratı.**
+**Sürekli Dijital Gelişim ve Rekabet İstihbaratı Platformu.**
 
-AwoScan; teknik SEO, üretken yapay zekâ görünürlüğü (GEO), sektörel rekabet ve dijital gelişim fırsatlarına odaklanan bir AWO Technologies ürünüdür.
+AwoScan; 11 teknik katmanda **480 tekil kural** (367 teknik + 113 AI/GEO), **178 aktif sektör ligi** (173 atanabilir kanonik sektör + 5 üst kategori hub) ve **175 mevzuat matrisi satırı** (162 benzersiz hedef) ile kanıta dayalı teknik SEO, AI/GEO hazırlığı ve sektörel kıyaslama sunar. Ölçülmeyen canlı AI kanalları açıkça `Ölçülmedi` olarak raporlanır.
 
-[Resmî web sitesi](https://awoscan.com) · [Türkçe dokümantasyon](https://github.com/atillaby/awoscan-docs#türkçe) · [İletişim](mailto:hello@awoscan.com)
+[Resmî web sitesi](https://awoscan.com) · [Metodoloji](https://awoscan.com/tr/methodology) · [Öz-Denetim & Şeffaflık](https://awoscan.com/tr/transparency) · [İletişim](mailto:hello@awoscan.com)
 
 ---
 
