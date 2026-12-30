@@ -31,6 +31,13 @@ AwoScan audits public websites with deterministic, evidence-backed rules — sep
 | Regulatory Pre-Assessment | **175 matrix rows** mapped to **162 unique canonical target sectors** (technical signals, not certification) |
 | AI Engine Coverage | Up to 12 AI engines documented transparently; plan quotas (e.g., Pro 5 LLM) denote tier limits, not platform total |
 
+## GEO Honesty & Live Self-Audit Benchmark (Dec 30, 2026)
+
+AwoScan separates **AI Readiness**, **AI Discoverability**, **AI Visibility**, **AI Citation**, and **Measurement Coverage** — and publishes real weaknesses alongside strengths:
+- **Self-Audit Reliability:** `124.9s` sequential timeout (`HTTP 504`) replaced by durable BullMQ async execution (`HTTP 202` + persistent `jobId`, idempotency, bounded retries, stale detection).
+- **Technical SEO Rescan (`awoscan.com`):** `seoScore` `75 → 80` (`schema=100`, `indexability=100`, `a11y=100`, `mobileUx=100`); `LOW` finding `SELF_META_DESCRIPTION_TOO_LONG` disclosed openly.
+- **Unbiased Parametric API Baseline (`batch_v2_1798654795581`, 108 trials, `$0.00`):** Legacy synthetic November batch quarantined; real unbranded category discovery is currently `0%` (brand-direct `100%`), and consumer AI search remains honestly labeled `NOT_MEASURED` (`integrityGatePassed=false` since `2/12 < 8/12`).
+
 ## Public Discovery & Verification Resources
 
 | Resource | Link |
