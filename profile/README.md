@@ -63,3 +63,6 @@ AwoScan; 11 teknik katmanda **480 tekil kural** (367 teknik + 113 AI/GEO), **178
 ---
 
 **AWO Technologies** · Türkiye
+
+### Bilingual Public Research Library (`atillaby/awoscan-docs`)
+- [Self-Audit & GEO Recovery Case Study (2026-12-30)](https://github.com/atillaby/awoscan-docs/blob/main/docs/case-study-2026-12-30-self-audit-geo-recovery.md) · [SEO vs GEO Methodology](https://github.com/atillaby/awoscan-docs/blob/main/docs/seo-vs-geo-methodology.md) · [AI Readiness vs AI Search Visibility](https://github.com/atillaby/awoscan-docs/blob/main/docs/ai-readiness-vs-ai-search-visibility.md) · [AI Crawler Research (9,489 domains)](https://github.com/atillaby/awoscan-docs/blob/main/docs/ai-crawler-accessibility-research.md) · [Sector SEO Benchmarks (2026)](https://github.com/atillaby/awoscan-docs/blob/main/docs/sector-seo-benchmark-research-2026.md) · [Transparent AI Measurement](https://github.com/atillaby/awoscan-docs/blob/main/docs/transparent-ai-measurement-methodology.md)
